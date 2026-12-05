@@ -58,6 +58,7 @@ conda-meta/
 *.avro
 *.sqlite
 *.db
+
 # Allow small sample data if needed
 !data/sample/
 
@@ -106,3 +107,18 @@ dmypy.json
 *.swo
 .DS_Store
 Thumbs.db
+
+# ==========================================
+# Part B - Image Classification
+# ==========================================
+
+# Ignore large datasets and generated data
+/part_b_images/dataset/
+/part_b_images/processed_data/
+/part_b_images/extracted_features/
+
+# Allow trained models, scalers and mapping
+!/part_b_images/models/*.pkl
+
+# Allow class labels
+!/part_b_images/models/classes.npy
